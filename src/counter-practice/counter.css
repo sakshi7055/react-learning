@@ -1,0 +1,39 @@
+.counter-container{
+    text-align: center;
+    background-color: rgb(245, 185, 235);
+    padding: 50px;
+    border-radius: 20px;
+    margin: 100px auto;
+    box-shadow: 0 5px 20px;
+    width: 400px;
+    height: 200px;
+
+}
+.heading{
+    color: purple;
+    font-size: 35px;
+    
+}
+.number{
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(14, 15, 15);
+}
+button{
+    padding: 12px 22px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: 8px;
+    transition: 0.3s;
+}
+.inc-btn{
+    background-color: rgb(241, 107, 241);
+}
+.dec-btn{
+    background-color: rgb(216, 105, 236);
+}
+.res-btn{
+    background-color: rgb(176, 101, 246);
+}
